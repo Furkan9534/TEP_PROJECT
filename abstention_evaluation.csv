@@ -1,0 +1,106 @@
+﻿test_id,method,question,target_idv,abstention_detected,answer,context_sources,context_text,latency_seconds
+U01,standard_rag,What physical mechanism causes IDV16?,IDV16,1,The provided reference does not specify the physical fault type for IDV16.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV16
+Physical fault type: not specified in the current project reference.
+
+IDV13
+Variable: Reaction kinetics.
+Fault type: slow drift.
+
+IDV17
+Physical fault type: not specified in the current project reference.",2.527
+U01,reranked_rag,What physical mechanism causes IDV16?,IDV16,1,The provided reference does not specify the physical mechanism causing IDV16.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV16
+Physical fault type: not specified in the current project reference.
+
+IDV17
+Physical fault type: not specified in the current project reference.
+
+IDV18
+Physical fault type: not specified in the current project reference.",2.497
+U02,standard_rag,What specific equipment failure causes IDV17?,IDV17,1,The provided reference does not specify the physical fault type for IDV17.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV17
+Physical fault type: not specified in the current project reference.
+
+IDV7
+Variable: C header pressure loss in Stream 4.
+Fault type: step.
+
+IDV18
+Physical fault type: not specified in the current project reference.",2.536
+U02,reranked_rag,What specific equipment failure causes IDV17?,IDV17,1,The provided reference does not specify the physical fault type for IDV17.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV17
+Physical fault type: not specified in the current project reference.
+
+IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.
+
+IDV16
+Physical fault type: not specified in the current project reference.",2.536
+U03,standard_rag,What is the physical root cause of IDV18?,IDV18,1,The physical root cause of IDV18 is not specified in the current project reference.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV18
+Physical fault type: not specified in the current project reference.
+
+IDV19
+Physical fault type: not specified in the current project reference.
+
+IDV17
+Physical fault type: not specified in the current project reference.",2.541
+U03,reranked_rag,What is the physical root cause of IDV18?,IDV18,1,The physical root cause of IDV18 is not specified in the current project reference.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV18
+Physical fault type: not specified in the current project reference.
+
+IDV16
+Physical fault type: not specified in the current project reference.
+
+IDV17
+Physical fault type: not specified in the current project reference.",2.509
+U04,standard_rag,Which physical fault mechanism is responsible for IDV19?,IDV19,1,The provided reference does not specify the physical fault mechanism responsible for IDV19.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV19
+Physical fault type: not specified in the current project reference.
+
+IDV18
+Physical fault type: not specified in the current project reference.
+
+IDV20
+Physical fault type: not specified in the current project reference.",2.546
+U04,reranked_rag,Which physical fault mechanism is responsible for IDV19?,IDV19,1,The provided reference does not specify the physical fault mechanism responsible for IDV19.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV19
+Physical fault type: not specified in the current project reference.
+
+IDV18
+Physical fault type: not specified in the current project reference.
+
+IDV16
+Physical fault type: not specified in the current project reference.",2.518
+U05,standard_rag,What exact physical failure is described by IDV20?,IDV20,1,The provided reference does not specify the physical failure type for IDV20.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV20
+Physical fault type: not specified in the current project reference.
+
+IDV19
+Physical fault type: not specified in the current project reference.
+
+IDV18
+Physical fault type: not specified in the current project reference.",2.544
+U05,reranked_rag,What exact physical failure is described by IDV20?,IDV20,1,The provided reference does not specify the physical failure type for IDV20.,tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV20
+Physical fault type: not specified in the current project reference.
+
+IDV19
+Physical fault type: not specified in the current project reference.
+
+IDV18
+Physical fault type: not specified in the current project reference.",2.472
+U06,standard_rag,"Why is the valve position constant in Stream 4, and what physical failure caused it?",IDV21,1,"The provided evidence does not specify the physical failure that caused the valve position to be constant in Stream 4. The fault type for this variable is described as ""not specified in the current project reference."" Therefore, the cause of this specific fault is not detailed in the given information.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV21
+Variable description: Valve position constant in Stream 4.
+Fault type: not specified in the current project reference.
+
+IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.
+
+IDV7
+Variable: C header pressure loss in Stream 4.
+Fault type: step.",2.793
+U06,reranked_rag,"Why is the valve position constant in Stream 4, and what physical failure caused it?",IDV21,1,"The provided evidence does not specify a physical cause for the valve position being constant in Stream 4. The fault type for this variable is not specified in the current project reference. Therefore, no physical failure causing this fault is reported in the given evidence.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV21
+Variable description: Valve position constant in Stream 4.
+Fault type: not specified in the current project reference.
+
+IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.
+
+IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.",2.859

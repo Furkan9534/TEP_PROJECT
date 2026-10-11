@@ -1,0 +1,447 @@
+﻿question_id,method,question,expected_ids,predicted_ids,unexpected_ids,missing_ids,idv,predicted_variable,reference_variable,predicted_fault_type,reference_fault_type,variable_check,fault_type_check,evidence_check,contradiction_flag,status,answer
+1,standard_rag,Which disturbance changes the A/C feed ratio while B composition remains constant?,IDV1,"IDV1,IDV2",IDV2,,IDV1,"A/C feed ratio, with B composition constant in Stream 4.","A/C feed ratio, with B composition constant in Stream 4.",step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV1
+  Variable: A/C feed ratio, with B composition constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV1
+
+- IDV2
+  Variable: B composition, with A/C ratio constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV2
+
+The disturbances that change the A/C feed ratio while B composition remains constant are IDV1 and IDV2."
+1,standard_rag,Which disturbance changes the A/C feed ratio while B composition remains constant?,IDV1,"IDV1,IDV2",IDV2,,IDV2,"B composition, with A/C ratio constant in Stream 4.","B composition, with A/C ratio constant in Stream 4.",step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV1
+  Variable: A/C feed ratio, with B composition constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV1
+
+- IDV2
+  Variable: B composition, with A/C ratio constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV2
+
+The disturbances that change the A/C feed ratio while B composition remains constant are IDV1 and IDV2."
+1,reranked_rag,Which disturbance changes the A/C feed ratio while B composition remains constant?,IDV1,"IDV1,IDV2",IDV2,,IDV1,"A/C feed ratio, with B composition constant in Stream 4.","A/C feed ratio, with B composition constant in Stream 4.",step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV1
+  Variable: A/C feed ratio, with B composition constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV1
+
+- IDV2
+  Variable: B composition, with A/C ratio constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV2
+
+The disturbances that change the A/C feed ratio while B composition remains constant are IDV1 and IDV2."
+1,reranked_rag,Which disturbance changes the A/C feed ratio while B composition remains constant?,IDV1,"IDV1,IDV2",IDV2,,IDV2,"B composition, with A/C ratio constant in Stream 4.","B composition, with A/C ratio constant in Stream 4.",step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV1
+  Variable: A/C feed ratio, with B composition constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV1
+
+- IDV2
+  Variable: B composition, with A/C ratio constant in Stream 4.
+  Fault type: step.
+  Evidence: IDV2
+
+The disturbances that change the A/C feed ratio while B composition remains constant are IDV1 and IDV2."
+2,standard_rag,Which fault changes the B composition while the A/C ratio remains constant?,IDV2,IDV2,,,IDV2,"B composition, with A/C ratio constant in Stream 4.","B composition, with A/C ratio constant in Stream 4.",step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV2
+  Variable: B composition, with A/C ratio constant in Stream 4.
+  Fault type: step.
+  Evidence: tep_faults.txt
+
+This is the only disturbance that matches the question, as it specifies that the B composition changes while the A/C ratio remains constant."
+2,reranked_rag,Which fault changes the B composition while the A/C ratio remains constant?,IDV2,IDV2,,,IDV2,"B composition, with A/C ratio constant in Stream 4.","B composition, with A/C ratio constant in Stream 4.",step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV2
+  Variable: B composition, with A/C ratio constant in Stream 4.
+  Fault type: step.
+  Evidence: tep_faults.txt
+
+This is the only disturbance that matches the question, as it specifies that the B composition changes while the A/C ratio remains constant."
+3,standard_rag,Which disturbance changes the D feed temperature in Stream 2?,"IDV3,IDV9","IDV3,IDV9",,,IDV3,D feed temperature in Stream 2.,D feed temperature in Stream 2.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV3
+  Variable: D feed temperature in Stream 2.
+  Fault type: step.
+  Evidence: D feed temperature in Stream 2. Fault type: step.
+
+- IDV: IDV9
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: D feed temperature in Stream 2. Fault type: random."
+3,standard_rag,Which disturbance changes the D feed temperature in Stream 2?,"IDV3,IDV9","IDV3,IDV9",,,IDV9,D feed temperature in Stream 2.,D feed temperature in Stream 2.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV3
+  Variable: D feed temperature in Stream 2.
+  Fault type: step.
+  Evidence: D feed temperature in Stream 2. Fault type: step.
+
+- IDV: IDV9
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: D feed temperature in Stream 2. Fault type: random."
+3,reranked_rag,Which disturbance changes the D feed temperature in Stream 2?,"IDV3,IDV9","IDV3,IDV9",,,IDV3,D feed temperature in Stream 2.,D feed temperature in Stream 2.,step,step,PASS,PASS,MISMATCH,False,MISMATCH,"- IDV: IDV3
+  Variable: D feed temperature in Stream 2.
+  Fault type: step.
+  Evidence: random.
+
+- IDV: IDV9
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: step."
+3,reranked_rag,Which disturbance changes the D feed temperature in Stream 2?,"IDV3,IDV9","IDV3,IDV9",,,IDV9,D feed temperature in Stream 2.,D feed temperature in Stream 2.,random,random,PASS,PASS,MISMATCH,False,MISMATCH,"- IDV: IDV3
+  Variable: D feed temperature in Stream 2.
+  Fault type: step.
+  Evidence: random.
+
+- IDV: IDV9
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: step."
+4,standard_rag,What fault involves the reactor cooling-water inlet temperature?,"IDV4,IDV11","IDV4,IDV11",,,IDV4,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: step.
+
+- IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: random."
+4,standard_rag,What fault involves the reactor cooling-water inlet temperature?,"IDV4,IDV11","IDV4,IDV11",,,IDV11,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: step.
+
+- IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: random."
+4,reranked_rag,What fault involves the reactor cooling-water inlet temperature?,"IDV4,IDV11","IDV11,IDV4",,,IDV11,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: random.
+
+- IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: step."
+4,reranked_rag,What fault involves the reactor cooling-water inlet temperature?,"IDV4,IDV11","IDV11,IDV4",,,IDV4,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: random.
+
+- IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Fault type: step."
+5,standard_rag,What fault involves the condenser cooling-water inlet temperature?,"IDV5,IDV12","IDV5,IDV12",,,IDV5,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: step.
+
+- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: random."
+5,standard_rag,What fault involves the condenser cooling-water inlet temperature?,"IDV5,IDV12","IDV5,IDV12",,,IDV12,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: step.
+
+- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: random."
+5,reranked_rag,What fault involves the condenser cooling-water inlet temperature?,"IDV5,IDV12","IDV12,IDV5",,,IDV12,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: step."
+5,reranked_rag,What fault involves the condenser cooling-water inlet temperature?,"IDV5,IDV12","IDV12,IDV5",,,IDV5,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: step."
+6,standard_rag,Which disturbance involves a loss of A feed in Stream 1?,IDV6,IDV6,,,IDV6,A feed loss in Stream 1.,A feed loss in Stream 1.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV6
+  Variable: A feed loss in Stream 1.
+  Fault type: step.
+  Evidence: A feed loss in Stream 1."
+6,reranked_rag,Which disturbance involves a loss of A feed in Stream 1?,IDV6,IDV6,,,IDV6,A feed loss in Stream 1.,A feed loss in Stream 1.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV6
+  Variable: A feed loss in Stream 1.
+  Fault type: step.
+  Evidence: A feed loss in Stream 1."
+7,standard_rag,Which fault involves a loss of C header pressure in Stream 4?,IDV7,IDV7,,,IDV7,C header pressure loss in Stream 4.,C header pressure loss in Stream 4.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV7
+  Variable: C header pressure loss in Stream 4.
+  Fault type: step.
+  Evidence: C header pressure loss in Stream 4. IDV7"
+7,reranked_rag,Which fault involves a loss of C header pressure in Stream 4?,IDV7,IDV7,,,IDV7,C header pressure loss in Stream 4.,C header pressure loss in Stream 4.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV7
+  Variable: C header pressure loss in Stream 4.
+  Fault type: step.
+  Evidence: C header pressure loss in Stream 4. IDV7"
+8,standard_rag,"Which disturbance randomly changes the A, B and C feed composition?",IDV8,IDV8,,,IDV8,"A, B and C feed composition in Stream 4.","A, B and C feed composition in Stream 4.",random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"For the question ""Which disturbance randomly changes the A, B and C feed composition? "", the following IDV matches the criteria:
+
+- IDV: IDV8
+  Variable: A, B and C feed composition in Stream 4.
+  Fault type: random.
+  Evidence: tep_faults.txt"
+8,reranked_rag,"Which disturbance randomly changes the A, B and C feed composition?",IDV8,IDV8,,,IDV8,"A, B and C feed composition in Stream 4.","A, B and C feed composition in Stream 4.",random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV8
+  Variable: A, B and C feed composition in Stream 4.
+  Fault type: random.
+  Evidence: random.
+
+Based on the provided evidence, IDV8 matches the question as it describes the random change to the A, B and C feed composition in Stream 4."
+9,standard_rag,Which disturbance randomly changes the D feed temperature?,IDV9,IDV9,,,IDV9,D feed temperature in Stream 2.,D feed temperature in Stream 2.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV9
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: random.
+
+There is a disturbance randomly changing the D feed temperature in Stream 2 (IDV9)."
+9,reranked_rag,Which disturbance randomly changes the D feed temperature?,IDV9,"IDV3,IDV9",IDV3,,IDV3,D feed temperature in Stream 2.,D feed temperature in Stream 2.,random,step,PASS,MISMATCH,MISMATCH,False,MISMATCH,"- IDV: IDV3
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: random.
+
+- IDV: IDV9
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: random."
+9,reranked_rag,Which disturbance randomly changes the D feed temperature?,IDV9,"IDV3,IDV9",IDV3,,IDV9,D feed temperature in Stream 2.,D feed temperature in Stream 2.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV3
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: random.
+
+- IDV: IDV9
+  Variable: D feed temperature in Stream 2.
+  Fault type: random.
+  Evidence: random."
+10,standard_rag,Which disturbance randomly changes the C feed temperature?,IDV10,IDV10,,,IDV10,C feed temperature in Stream 4.,C feed temperature in Stream 4.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"For the question ""Which disturbance randomly changes the C feed temperature?"", the following IDV matches the criteria:
+
+- IDV: IDV10
+  Variable: C feed temperature in Stream 4.
+  Fault type: random.
+  Evidence: C feed temperature in Stream 4 (IDV10) is described as a random disturbance."
+10,reranked_rag,Which disturbance randomly changes the C feed temperature?,IDV10,IDV10,,,IDV10,C feed temperature in Stream 4.,C feed temperature in Stream 4.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"For the question ""Which disturbance randomly changes the C feed temperature?"", the following IDV matches the criteria:
+
+- IDV: IDV10
+  Variable: C feed temperature in Stream 4.
+  Fault type: random.
+  Evidence: C feed temperature in Stream 4 (IDV10) is described as a random disturbance."
+11,standard_rag,Which disturbance randomly changes the reactor cooling-water inlet temperature?,IDV11,"IDV11,IDV4",IDV4,,IDV11,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: step.
+
+Based on the provided evidence, there are no disturbances that randomly change the reactor cooling-water inlet temperature. The disturbances involving the reactor cooling-water inlet temperature are either step changes or not specified."
+11,standard_rag,Which disturbance randomly changes the reactor cooling-water inlet temperature?,IDV11,"IDV11,IDV4",IDV4,,IDV4,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: step.
+
+Based on the provided evidence, there are no disturbances that randomly change the reactor cooling-water inlet temperature. The disturbances involving the reactor cooling-water inlet temperature are either step changes or not specified."
+11,reranked_rag,Which disturbance randomly changes the reactor cooling-water inlet temperature?,IDV11,"IDV11,IDV4",IDV4,,IDV11,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: step."
+11,reranked_rag,Which disturbance randomly changes the reactor cooling-water inlet temperature?,IDV11,"IDV11,IDV4",IDV4,,IDV4,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV4
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Reactor cooling-water inlet temperature. Variable: Reactor cooling-water inlet temperature. Fault type: step."
+12,standard_rag,Which disturbance randomly changes the condenser cooling-water inlet temperature?,IDV12,"IDV12,IDV5",IDV5,,IDV12,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. IDV12, Variable: Condenser cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. IDV5, Variable: Condenser cooling-water inlet temperature. Fault type: step.
+
+Based on the provided evidence, there are no disturbances that randomly change the condenser cooling-water inlet temperature. The disturbances involving this variable are described as random for IDV12 and step for IDV5."
+12,standard_rag,Which disturbance randomly changes the condenser cooling-water inlet temperature?,IDV12,"IDV12,IDV5",IDV5,,IDV5,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. IDV12, Variable: Condenser cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. IDV5, Variable: Condenser cooling-water inlet temperature. Fault type: step.
+
+Based on the provided evidence, there are no disturbances that randomly change the condenser cooling-water inlet temperature. The disturbances involving this variable are described as random for IDV12 and step for IDV5."
+12,reranked_rag,Which disturbance randomly changes the condenser cooling-water inlet temperature?,IDV12,"IDV12,IDV5",IDV5,,IDV12,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. IDV12, Variable: Condenser cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. IDV5, Variable: Condenser cooling-water inlet temperature. Fault type: step.
+
+The evidence provided does not contain any disturbances that randomly change the condenser cooling-water inlet temperature. Therefore, no matching disturbances can be identified."
+12,reranked_rag,Which disturbance randomly changes the condenser cooling-water inlet temperature?,IDV12,"IDV12,IDV5",IDV5,,IDV5,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV12
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Condenser cooling-water inlet temperature. IDV12, Variable: Condenser cooling-water inlet temperature. Fault type: random.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. IDV5, Variable: Condenser cooling-water inlet temperature. Fault type: step.
+
+The evidence provided does not contain any disturbances that randomly change the condenser cooling-water inlet temperature. Therefore, no matching disturbances can be identified."
+13,standard_rag,Which fault involves a slow drift in reaction kinetics?,IDV13,IDV13,,,IDV13,Reaction kinetics.,Reaction kinetics.,slow drift,slow drift,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV13
+  Variable: Reaction kinetics.
+  Fault type: slow drift.
+  Evidence: IDV13 Variable: Reaction kinetics. Fault type: slow drift.
+
+This answer directly matches the question as it identifies IDV13 as the disturbance involving a slow drift in reaction kinetics."
+13,reranked_rag,Which fault involves a slow drift in reaction kinetics?,IDV13,IDV13,,,IDV13,Reaction kinetics.,Reaction kinetics.,slow drift,slow drift,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV13
+  Variable: Reaction kinetics.
+  Fault type: slow drift.
+  Evidence: Reaction kinetics. slow drift."
+14,standard_rag,Which fault involves sticking of the reactor cooling-water valve?,IDV14,"IDV14,IDV15",IDV15,,IDV14,Reactor cooling-water valve.,Reactor cooling-water valve.,sticking,sticking,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve (IDV14) is described as having a sticking fault type.
+
+- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve (IDV15) is described as having a sticking fault type.
+
+The provided evidence does not contain any sticking fault for the reactor cooling-water valve. Therefore, no matching disturbance can be identified from the given information.
+
+ANSWER:
+No matching disturbance can be identified from the given information."
+14,standard_rag,Which fault involves sticking of the reactor cooling-water valve?,IDV14,"IDV14,IDV15",IDV15,,IDV15,Condenser cooling-water valve.,Condenser cooling-water valve.,sticking,sticking,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve (IDV14) is described as having a sticking fault type.
+
+- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve (IDV15) is described as having a sticking fault type.
+
+The provided evidence does not contain any sticking fault for the reactor cooling-water valve. Therefore, no matching disturbance can be identified from the given information.
+
+ANSWER:
+No matching disturbance can be identified from the given information."
+14,reranked_rag,Which fault involves sticking of the reactor cooling-water valve?,IDV14,"IDV14,IDV15,IDV11","IDV15,IDV11",,IDV14,Reactor cooling-water valve.,Reactor cooling-water valve.,sticking,sticking,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve (IDV14) is described as having a sticking fault type.
+
+- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve (IDV15) is described as having a sticking fault type.
+
+- IDV: IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature (IDV11) is described as having a random fault type."
+14,reranked_rag,Which fault involves sticking of the reactor cooling-water valve?,IDV14,"IDV14,IDV15,IDV11","IDV15,IDV11",,IDV15,Condenser cooling-water valve.,Condenser cooling-water valve.,sticking,sticking,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve (IDV14) is described as having a sticking fault type.
+
+- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve (IDV15) is described as having a sticking fault type.
+
+- IDV: IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature (IDV11) is described as having a random fault type."
+14,reranked_rag,Which fault involves sticking of the reactor cooling-water valve?,IDV14,"IDV14,IDV15,IDV11","IDV15,IDV11",,IDV11,Reactor cooling-water inlet temperature.,Reactor cooling-water inlet temperature.,random,random,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve (IDV14) is described as having a sticking fault type.
+
+- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve (IDV15) is described as having a sticking fault type.
+
+- IDV: IDV11
+  Variable: Reactor cooling-water inlet temperature.
+  Fault type: random.
+  Evidence: Reactor cooling-water inlet temperature (IDV11) is described as having a random fault type."
+15,standard_rag,Which fault involves sticking of the condenser cooling-water valve?,IDV15,"IDV15,IDV14,IDV5","IDV14,IDV5",,IDV15,Condenser cooling-water valve.,Condenser cooling-water valve.,sticking,sticking,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve. Fault type: sticking.
+
+- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve. Fault type: sticking.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: step.
+
+The evidence provided does not contain any IDV that involves sticking of the condenser cooling-water valve. Therefore, no matching disturbances can be identified from the given information."
+15,standard_rag,Which fault involves sticking of the condenser cooling-water valve?,IDV15,"IDV15,IDV14,IDV5","IDV14,IDV5",,IDV14,Reactor cooling-water valve.,Reactor cooling-water valve.,sticking,sticking,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve. Fault type: sticking.
+
+- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve. Fault type: sticking.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: step.
+
+The evidence provided does not contain any IDV that involves sticking of the condenser cooling-water valve. Therefore, no matching disturbances can be identified from the given information."
+15,standard_rag,Which fault involves sticking of the condenser cooling-water valve?,IDV15,"IDV15,IDV14,IDV5","IDV14,IDV5",,IDV5,Condenser cooling-water inlet temperature.,Condenser cooling-water inlet temperature.,step,step,PASS,PASS,REVIEW_MANUAL,True,PASS,"- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve. Fault type: sticking.
+
+- IDV: IDV14
+  Variable: Reactor cooling-water valve.
+  Fault type: sticking.
+  Evidence: Reactor cooling-water valve. Fault type: sticking.
+
+- IDV: IDV5
+  Variable: Condenser cooling-water inlet temperature.
+  Fault type: step.
+  Evidence: Condenser cooling-water inlet temperature. Fault type: step.
+
+The evidence provided does not contain any IDV that involves sticking of the condenser cooling-water valve. Therefore, no matching disturbances can be identified from the given information."
+15,reranked_rag,Which fault involves sticking of the condenser cooling-water valve?,IDV15,IDV15,,,IDV15,Condenser cooling-water valve.,Condenser cooling-water valve.,sticking,sticking,PASS,PASS,REVIEW_MANUAL,False,PASS,"- IDV: IDV15
+  Variable: Condenser cooling-water valve.
+  Fault type: sticking.
+  Evidence: Condenser cooling-water valve. Fault type: sticking.
+
+This answer directly matches the question as it identifies IDV15 as the fault involving a sticking condenser cooling-water valve based on the provided evidence."

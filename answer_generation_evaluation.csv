@@ -1,0 +1,387 @@
+﻿question_id,method,question,expected_idv,predicted_idv,expected_fault_type,idv_correct,fault_type_correct,target_in_context,answer,context_sources,context_text,latency_seconds
+1,standard_rag,Which disturbance changes the A/C feed ratio while B composition stays constant in Stream 4?,IDV1,IDV1,step,1,1,1,"IDV1
+Fault type: step.
+Evidence: IDV1 specifies A/C feed ratio, with B composition constant in Stream 4, and the fault type is step.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.
+
+IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.
+
+IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.",3.813
+1,reranked_rag,Which disturbance changes the A/C feed ratio while B composition stays constant in Stream 4?,IDV1,IDV1,step,1,1,1,"IDV1
+Fault type: step.
+Evidence: Variable: A/C feed ratio, with B composition constant in Stream 4.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.
+
+IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.
+
+IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.",2.398
+2,standard_rag,Which disturbance changes B composition while the A/C ratio stays constant in Stream 4?,IDV2,IDV2,step,1,1,1,"IDV2
+Fault type: step.
+Evidence: IDV2 specifies B composition with A/C ratio constant in Stream 4.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.
+
+IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.
+
+IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.",2.624
+2,reranked_rag,Which disturbance changes B composition while the A/C ratio stays constant in Stream 4?,IDV2,IDV2,step,1,1,1,"IDV2
+Fault type: step.
+Evidence: Variable: B composition, with A/C ratio constant in Stream 4.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.
+
+IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.
+
+IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.",2.554
+3,standard_rag,Which fault affects the D feed temperature in Stream 2 as a step change?,IDV3,IDV3,step,1,1,1,"IDV: IDV3
+Fault type: step.
+Evidence: The feed temperature in Stream 2 is affected by IDV3 with a step fault type.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV3
+Variable: D feed temperature in Stream 2.
+Fault type: step.
+
+IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.
+
+IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.",2.619
+3,reranked_rag,Which fault affects the D feed temperature in Stream 2 as a step change?,IDV3,IDV3,step,1,1,1,"IDV3
+Fault type: step.
+Evidence: IDV3 identifies the D feed temperature in Stream 2 and is explicitly stated to have a step fault type.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV3
+Variable: D feed temperature in Stream 2.
+Fault type: step.
+
+IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.
+
+IDV6
+Variable: A feed loss in Stream 1.
+Fault type: step.",2.602
+4,standard_rag,Which fault is a step change in reactor cooling-water inlet temperature?,IDV4,IDV4,step,1,1,1,"IDV: IDV4
+Fault type: step
+Evidence: IDV4 Variable: Reactor cooling-water inlet temperature. Fault type: step.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.
+
+IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.
+
+IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.",2.618
+4,reranked_rag,Which fault is a step change in reactor cooling-water inlet temperature?,IDV4,IDV4,step,1,1,1,"IDV4
+Fault type: step.
+Evidence: IDV4's Variable (Reactor cooling-water inlet temperature) is explicitly stated to have a fault type of step.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.
+
+IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.
+
+IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.",2.628
+5,standard_rag,Which fault is a step change in condenser cooling-water inlet temperature?,IDV5,IDV5,step,1,1,1,"IDV: IDV5
+Fault type: step.
+Evidence: The provided reference specifies that IDV5's variable (Condenser cooling-water inlet temperature) has a fault type of step.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.
+
+IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.
+
+IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.",2.748
+5,reranked_rag,Which fault is a step change in condenser cooling-water inlet temperature?,IDV5,IDV5,step,1,1,1,"IDV5
+Fault type: step.
+Evidence: The provided reference specifies that IDV5 corresponds to the Condenser cooling-water inlet temperature and its fault type is step.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.
+
+IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.
+
+IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.",2.672
+6,standard_rag,Which step fault involves loss of the A feed in Stream 1?,IDV6,IDV6,step,1,1,1,"IDV6
+Fault type: step
+Evidence: IDV6 specifies a feed loss in Stream 1, which matches the question's criteria.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV6
+Variable: A feed loss in Stream 1.
+Fault type: step.
+
+IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.
+
+IDV3
+Variable: D feed temperature in Stream 2.
+Fault type: step.",2.657
+6,reranked_rag,Which step fault involves loss of the A feed in Stream 1?,IDV6,IDV6,step,1,1,1,"IDV6
+Fault type: step
+Evidence: IDV6 specifies a feed loss in Stream 1, which is a step fault.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV6
+Variable: A feed loss in Stream 1.
+Fault type: step.
+
+IDV3
+Variable: D feed temperature in Stream 2.
+Fault type: step.
+
+IDV7
+Variable: C header pressure loss in Stream 4.
+Fault type: step.",2.589
+7,standard_rag,Which step fault involves loss of C header pressure in Stream 4?,IDV7,IDV7,step,1,1,1,"IDV7
+Fault type: step
+Evidence: IDV7's variable ""C header pressure loss in Stream 4"" is explicitly stated to be a step fault.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV7
+Variable: C header pressure loss in Stream 4.
+Fault type: step.
+
+IDV6
+Variable: A feed loss in Stream 1.
+Fault type: step.
+
+IDV3
+Variable: D feed temperature in Stream 2.
+Fault type: step.",2.695
+7,reranked_rag,Which step fault involves loss of C header pressure in Stream 4?,IDV7,IDV7,step,1,1,1,"IDV7
+Fault type: step
+Evidence: IDV7's variable C header pressure loss in Stream 4 is explicitly supported by the evidence.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV7
+Variable: C header pressure loss in Stream 4.
+Fault type: step.
+
+IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.
+
+IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.",2.677
+8,standard_rag,"Which random fault affects A, B and C feed composition in Stream 4?",IDV8,IDV8,random,1,1,1,"IDV8
+Fault type: random.
+Evidence: IDV8 identifies the feed composition of Stream 4, which is affected by a random fault.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.
+
+IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random.
+
+IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.",2.754
+8,reranked_rag,"Which random fault affects A, B and C feed composition in Stream 4?",IDV8,IDV8,random,1,1,1,"IDV8
+Fault type: random.
+Evidence: IDV8 identifies the feed composition in Stream 4 as the variable affected by a random fault.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.
+
+IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random.
+
+IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.",2.606
+9,standard_rag,Which random fault affects D feed temperature in Stream 2?,IDV9,IDV9,random,1,1,1,"IDV9
+Fault type: random.
+Evidence: IDV9 identifies the D feed temperature in Stream 2 as affected by a random fault.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.
+
+IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random.
+
+IDV3
+Variable: D feed temperature in Stream 2.
+Fault type: step.",2.632
+9,reranked_rag,Which random fault affects D feed temperature in Stream 2?,IDV9,IDV9,random,1,1,1,"IDV9
+Fault type: random.
+Evidence: IDV9 identifies the D feed temperature in Stream 2 and is explicitly stated to have a random fault type.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.
+
+IDV3
+Variable: D feed temperature in Stream 2.
+Fault type: step.
+
+IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random.",2.664
+10,standard_rag,Which random fault affects C feed temperature in Stream 4?,IDV10,IDV10,random,1,1,1,"IDV: IDV10
+Fault type: random.
+Evidence: The provided evidence explicitly states that IDV10 corresponds to the C feed temperature in Stream 4 and has a fault type of random.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random.
+
+IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.
+
+IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.",2.742
+10,reranked_rag,Which random fault affects C feed temperature in Stream 4?,IDV10,IDV10,random,1,1,1,"IDV: IDV10
+Fault type: random.
+Evidence: The provided reference specifies that IDV10 corresponds to the C feed temperature in Stream 4, and its fault type is random.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random.
+
+IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.
+
+IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.",2.773
+11,standard_rag,Which random fault affects reactor cooling-water inlet temperature?,IDV11,IDV11,random,1,1,1,"IDV: IDV11
+Fault type: random
+Evidence: The provided reference specifies that IDV11 corresponds to the Reactor cooling-water inlet temperature and has a fault type of random.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.
+
+IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.
+
+IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.",2.904
+11,reranked_rag,Which random fault affects reactor cooling-water inlet temperature?,IDV11,IDV11,random,1,1,1,"IDV: IDV11
+Fault type: random
+Evidence: The provided reference specifies that IDV11 corresponds to the Reactor cooling-water inlet temperature and has a fault type of random.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.
+
+IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.
+
+IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.",2.754
+12,standard_rag,Which random fault affects condenser cooling-water inlet temperature?,IDV12,IDV12,random,1,1,1,"IDV: IDV12
+Fault type: random
+Evidence: The provided reference specifies that IDV12 corresponds to the Condenser cooling-water inlet temperature and has a fault type of random.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.
+
+IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.
+
+IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.",2.888
+12,reranked_rag,Which random fault affects condenser cooling-water inlet temperature?,IDV12,IDV12,random,1,1,1,"IDV: IDV12
+Fault type: random
+Evidence: The provided reference specifies that IDV12 corresponds to the Condenser cooling-water inlet temperature and has a fault type of random.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.
+
+IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.
+
+IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.",2.76
+13,standard_rag,Which fault is described as a slow drift in reaction kinetics?,IDV13,IDV13,slow drift,1,1,1,"IDV: IDV13
+Fault type: slow drift
+Evidence: The provided reference specifies that IDV13 corresponds to the variable ""Reaction kinetics"" and has a fault type of ""slow drift.""",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV13
+Variable: Reaction kinetics.
+Fault type: slow drift.
+
+Tennessee Eastman Process (TEP) Fault Reference
+
+IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.",2.716
+13,reranked_rag,Which fault is described as a slow drift in reaction kinetics?,IDV13,IDV13,slow drift,1,1,1,"IDV: IDV13
+Fault type: slow drift
+Evidence: The provided reference specifies that IDV13 corresponds to Reaction kinetics and has a fault type of slow drift.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV13
+Variable: Reaction kinetics.
+Fault type: slow drift.
+
+IDV17
+Physical fault type: not specified in the current project reference.
+
+IDV18
+Physical fault type: not specified in the current project reference.",2.668
+14,standard_rag,Which fault involves sticking of the reactor cooling-water valve?,IDV14,IDV14,sticking,1,1,1,"IDV: IDV14
+Fault type: sticking.
+Evidence: The provided reference specifies that IDV14 corresponds to the Reactor cooling-water valve, and the fault type is sticking.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.
+
+IDV15
+Variable: Condenser cooling-water valve.
+Fault type: sticking.
+
+IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.",2.754
+14,reranked_rag,Which fault involves sticking of the reactor cooling-water valve?,IDV14,IDV14,sticking,1,1,1,"IDV: IDV14
+Fault type: sticking
+Evidence: IDV14 Variable: Reactor cooling-water valve. Fault type: sticking.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.
+
+IDV15
+Variable: Condenser cooling-water valve.
+Fault type: sticking.
+
+IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.",2.642
+15,standard_rag,Which fault involves sticking of the condenser cooling-water valve?,IDV15,IDV15,sticking,1,1,1,"IDV: IDV15
+Fault type: sticking.
+Evidence: The provided reference specifies that IDV15 corresponds to the Condenser cooling-water valve, and its fault type is sticking.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV15
+Variable: Condenser cooling-water valve.
+Fault type: sticking.
+
+IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.
+
+IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.",2.833
+15,reranked_rag,Which fault involves sticking of the condenser cooling-water valve?,IDV15,IDV15,sticking,1,1,1,"IDV: IDV15
+Fault type: sticking
+Evidence: The provided reference specifies that IDV15 corresponds to the Condenser cooling-water valve, and its fault type is sticking.",tep_faults.txt;tep_faults.txt;tep_faults.txt,"IDV15
+Variable: Condenser cooling-water valve.
+Fault type: sticking.
+
+IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.
+
+IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.",2.756

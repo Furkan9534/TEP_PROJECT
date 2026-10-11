@@ -1,0 +1,116 @@
+﻿test_id,question,target_id,embedding_rank,reranker_rank,target_in_embedding_top10,embedding_top1_source,reranker_top1_source,embedding_top1_text,reranker_top1_text
+H01,Which abrupt disturbance changes the A-to-C ratio while the B fraction is held steady?,IDV1,2,2,1,tep_faults.txt,tep_faults.txt,"IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.","IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step."
+H02,"In Stream 4, which step event alters B content without changing the A/C proportion?",IDV2,1,1,1,tep_faults.txt,tep_faults.txt,"IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.","IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step."
+H03,Which sudden event changes the temperature of the D stream entering through Stream 2?,IDV3,2,2,1,tep_faults.txt,tep_faults.txt,"IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.","IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random."
+H04,Which abrupt temperature disturbance occurs at the reactor cooling-water inlet?,IDV4,2,2,1,tep_faults.txt,tep_faults.txt,"IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.","IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random."
+H05,Which sudden temperature disturbance occurs at the condenser cooling-water inlet?,IDV5,1,2,1,tep_faults.txt,tep_faults.txt,"IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.","IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random."
+H06,Which step event corresponds to a loss of the A feed supplied through Stream 1?,IDV6,1,1,1,tep_faults.txt,tep_faults.txt,"IDV6
+Variable: A feed loss in Stream 1.
+Fault type: step.","IDV6
+Variable: A feed loss in Stream 1.
+Fault type: step."
+H07,Which step fault concerns a pressure loss in the C header associated with Stream 4?,IDV7,1,1,1,tep_faults.txt,tep_faults.txt,"IDV7
+Variable: C header pressure loss in Stream 4.
+Fault type: step.","IDV7
+Variable: C header pressure loss in Stream 4.
+Fault type: step."
+H08,"Which randomly varying disturbance changes the mixture proportions of A, B and C in Stream 4?",IDV8,1,1,1,tep_faults.txt,tep_faults.txt,"IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.","IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random."
+H09,Which fault randomly varies the temperature of the D feed entering through Stream 2?,IDV9,1,1,1,tep_faults.txt,tep_faults.txt,"IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.","IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random."
+H10,Which random temperature variation affects the C feed in Stream 4?,IDV10,1,1,1,tep_faults.txt,tep_faults.txt,"IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random.","IDV10
+Variable: C feed temperature in Stream 4.
+Fault type: random."
+H11,The reactor coolant inlet temperature varies randomly rather than changing in a single step. Which entry matches?,IDV11,1,1,1,tep_faults.txt,tep_faults.txt,"IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random.","IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random."
+H12,The condenser coolant inlet temperature fluctuates randomly. Which entry describes this rather than a step change?,IDV12,2,1,1,tep_faults.txt,tep_faults.txt,"IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step.","IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random."
+H13,Which entry represents reaction kinetics changing gradually over time instead of abruptly?,IDV13,1,1,1,tep_faults.txt,tep_faults.txt,"IDV13
+Variable: Reaction kinetics.
+Fault type: slow drift.","IDV13
+Variable: Reaction kinetics.
+Fault type: slow drift."
+H14,Which entry lists a sticking fault affecting the reactor cooling-water valve?,IDV14,1,1,1,tep_faults.txt,tep_faults.txt,"IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.","IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking."
+H15,Which entry lists a sticking fault affecting the condenser cooling-water valve?,IDV15,1,1,1,tep_faults.txt,tep_faults.txt,"IDV15
+Variable: Condenser cooling-water valve.
+Fault type: sticking.","IDV15
+Variable: Condenser cooling-water valve.
+Fault type: sticking."
+H16,"Which step disturbance affects reactor coolant inlet temperature, rather than random variation?",IDV4,1,2,1,tep_faults.txt,tep_faults.txt,"IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.","IDV11
+Variable: Reactor cooling-water inlet temperature.
+Fault type: random."
+H17,"Which random disturbance affects condenser coolant inlet temperature, rather than a step change?",IDV12,1,1,1,tep_faults.txt,tep_faults.txt,"IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random.","IDV12
+Variable: Condenser cooling-water inlet temperature.
+Fault type: random."
+H18,"Which random fault affects D-feed temperature, rather than a step disturbance in that stream?",IDV9,1,1,1,tep_faults.txt,tep_faults.txt,"IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random.","IDV9
+Variable: D feed temperature in Stream 2.
+Fault type: random."
+H19,"Which step fault affects condenser coolant inlet temperature, not the reactor coolant inlet?",IDV5,2,1,1,tep_faults.txt,tep_faults.txt,"IDV4
+Variable: Reactor cooling-water inlet temperature.
+Fault type: step.","IDV5
+Variable: Condenser cooling-water inlet temperature.
+Fault type: step."
+H20,Which valve-related entry concerns the reactor cooling-water system rather than the condenser system?,IDV14,1,1,1,tep_faults.txt,tep_faults.txt,"IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking.","IDV14
+Variable: Reactor cooling-water valve.
+Fault type: sticking."
+H21,"Which event changes the A/C feed ratio while leaving B composition unchanged, rather than changing B composition itself?",IDV1,1,1,1,tep_faults.txt,tep_faults.txt,"IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step.","IDV1
+Variable: A/C feed ratio, with B composition constant in Stream 4.
+Fault type: step."
+H22,"Which event changes B composition while the A/C ratio stays fixed, rather than changing the A/C ratio itself?",IDV2,1,1,1,tep_faults.txt,tep_faults.txt,"IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step.","IDV2
+Variable: B composition, with A/C ratio constant in Stream 4.
+Fault type: step."
+H23,"Which random disturbance changes the composition of the A, B and C feed mixture, rather than a feed temperature?",IDV8,1,1,1,tep_faults.txt,tep_faults.txt,"IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random.","IDV8
+Variable: A, B and C feed composition in Stream 4.
+Fault type: random."

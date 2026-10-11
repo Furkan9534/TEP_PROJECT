@@ -1,0 +1,3 @@
+﻿method,question_count,exact_matches,exact_match_rate,expected_ids_found,expected_id_recall,answers_with_extra_ids,extra_id_answer_rate,answers_with_contradictions,answers_with_evidence_mismatches,average_latency_seconds
+standard_rag,15,10,0.6667,15,1.0,5,0.3333,4,0,3.369
+reranked_rag,15,10,0.6667,15,1.0,5,0.3333,1,2,3.007

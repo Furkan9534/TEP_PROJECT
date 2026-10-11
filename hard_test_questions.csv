@@ -1,0 +1,16 @@
+﻿question_id,question,expected_ids,expected_fault_type
+1,Which fault changes the relative feed proportions in Stream 4 without changing the proportion of component B?,IDV1,step
+2,Which disturbance affects component B in Stream 4 while the A-to-C feed ratio is maintained?,IDV2,step
+3,Which disturbance causes an abrupt change in the temperature of the D feed entering through Stream 2?,IDV3,step
+4,Which fault abruptly changes the temperature of the cooling water entering the reactor?,IDV4,step
+5,Which fault abruptly changes the temperature of the cooling water entering the condenser?,IDV5,step
+6,Which fault represents a reduction in the supply of component A through Stream 1?,IDV6,step
+7,Which disturbance reduces the pressure available in the C feed header?,IDV7,step
+8,"Which fault introduces random variation in the feed mixture containing A, B, and C?",IDV8,random
+9,Which fault causes irregular changes in the temperature of the D feed?,IDV9,random
+10,Which disturbance randomly affects the temperature of the C feed entering Stream 4?,IDV10,random
+11,Which fault causes random changes in the temperature of the water used to cool the reactor?,IDV11,random
+12,Which disturbance randomly changes the temperature of the water entering the condenser cooling system?,IDV12,random
+13,Which fault describes a gradual change in the reaction kinetics rather than an abrupt change?,IDV13,slow drift
+14,Which fault concerns a reactor cooling-water valve that no longer responds normally and becomes stuck?,IDV14,sticking
+15,Which fault concerns a stuck valve in the condenser cooling-water system?,IDV15,sticking

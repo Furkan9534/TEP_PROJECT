@@ -1,0 +1,3 @@
+﻿method,question_count,idv_accuracy,fault_type_accuracy,joint_accuracy,target_retrieval_rate,answers_with_extra_ids,extra_id_answer_rate,average_answer_latency_seconds
+standard_rag,15,1.0,1.0,1.0,1.0,0,0.0,2.8
+reranked_rag,15,1.0,1.0,1.0,1.0,0,0.0,2.65
