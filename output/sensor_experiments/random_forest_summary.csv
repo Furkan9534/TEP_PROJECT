@@ -1,0 +1,2 @@
+model,train_samples,test_samples,features,classes,accuracy,balanced_accuracy,macro_f1,weighted_f1
+RandomForest,10580,21120,52,22,0.5850378787878788,0.6417213804713805,0.6316259287887505,0.5967949882300027
